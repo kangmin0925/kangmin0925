@@ -13,4 +13,5 @@
 - 대학교 1학년 전공 과목 전부 A 이상
 
 ## 저장소
-- [c-cpp-study](https://github.com/kangmin0925/c-cpp-study) — C·C++ 공부 일지와 예제 코드
+- [c-study](https://github.com/kangmin0925/c-study) — C 언어 공부 일지와 예제 코드
+- [cpp-study](https://github.com/kangmin0925/cpp-study) — C++ 공부 일지와 예제 코드
