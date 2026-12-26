@@ -1,16 +1,16 @@
-## Hi there 👋
+# 안녕하세요, 이강민입니다 👋
 
-<!--
-**kangmin0925/kangmin0925** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2027학년도 인하대학교 컴퓨터공학과 입학을 앞두고, C 언어 기초부터 차근차근 공부하고 있습니다.
+공부 과정과 프로젝트를 이곳에 기록하며 포트폴리오로 쌓아가는 중입니다.
 
-Here are some ideas to get you started:
+## 지금 공부하는 것
+- C 언어 기초 (변수, 조건문, 반복문, 배열, 포인터, 함수)
+- 이후 C++와 객체지향 프로그래밍 입문 예정
+- Python 기초
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 목표
+- 입학 전까지 C 기초를 끝내고 C++ 클래스 입문까지 가기
+- 대학교 1학년 전공 과목 전부 A 이상
+
+## 저장소
+- [c-cpp-study](https://github.com/kangmin0925/c-cpp-study) — C·C++ 공부 일지와 예제 코드
